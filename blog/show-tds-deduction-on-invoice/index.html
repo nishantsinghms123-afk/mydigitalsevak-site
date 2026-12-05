@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BSGKNS7J31"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BSGKNS7J31');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>How to Show TDS Deduction on an Invoice (India, 2026)</title>
+<meta name="description" content="How to show TDS on an invoice in India: keep the GST total gross, add a TDS line and net payable below it, and record the short payment the right way." />
+<link rel="canonical" href="https://mydigitalsevak.in/blog/show-tds-deduction-on-invoice/" />
+<meta name="theme-color" content="#0A0A0B" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<meta property="og:title" content="How to Show TDS Deduction on an Invoice (India, 2026)" />
+<meta property="og:description" content="Gross, TDS, net payable: what goes on an Indian service invoice when the client deducts TDS, a worked layout, and how to book the payment." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://mydigitalsevak.in/blog/show-tds-deduction-on-invoice/" />
+<meta property="og:site_name" content="My Digital Sevak" />
+<meta property="og:image" content="https://mydigitalsevak.in/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="How to Show TDS Deduction on an Invoice (India, 2026)" />
+<meta name="twitter:image" content="https://mydigitalsevak.in/assets/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Show TDS Deduction on an Invoice (India, 2026)",
+  "description": "How to show TDS on an invoice in India: keep the GST total gross, add a TDS line and net payable below it, and record the short payment the right way.",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "author": { "@type": "Person", "name": "Nishant Singh", "url": "https://mydigitalsevak.in/about/", "jobTitle": "Founder, My Digital Sevak" },
+  "publisher": { "@type": "Organization", "name": "My Digital Sevak", "logo": { "@type": "ImageObject", "url": "https://mydigitalsevak.in/assets/icon-512.png" } },
+  "mainEntityOfPage": "https://mydigitalsevak.in/blog/show-tds-deduction-on-invoice/",
+  "image": "https://mydigitalsevak.in/assets/og-image.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mydigitalsevak.in/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mydigitalsevak.in/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "Show TDS Deduction on an Invoice", "item": "https://mydigitalsevak.in/blog/show-tds-deduction-on-invoice/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Should TDS be deducted from the invoice total?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The invoice total stays the full taxable value plus GST, because that is the value of your supply and what goes into GSTR-1. TDS is deducted by the client when they pay. You can show it below the total as an information line, followed by the net amount you expect to receive." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is TDS calculated on the GST-inclusive amount?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No, provided GST is shown separately on the invoice. CBDT Circular 23/2017 says TDS applies to the amount excluding the GST component. On a ₹50,000 + 18% GST invoice, TDS at 2% is ₹1,000, not ₹1,180. If your invoice shows one lump sum, the client may deduct on the whole amount." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I issue a credit note when the client pays less because of TDS?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. A credit note reduces the value of your supply and your GST, but TDS is not a discount. It is your income tax, paid to the government on your behalf. Record the payment as the amount received plus a TDS receivable, which together settle the invoice in full." }
+    }
+  ]
+}
+</script>
+<!-- Fontshare: Clash Display + Satoshi -->
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#0A0A0B;--bg2:#0E0E11;--surface:rgba(255,255,255,.03);--border:rgba(255,255,255,.09);
+--ink:#F4F4F6;--ink2:rgba(255,255,255,.82);--ink3:rgba(255,255,255,.6);
+--brand:#ff00ee;--brand-light:#FF66F5;--brand-wash:rgba(255,0,238,.12);--cyan:#46E0FF}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Satoshi',system-ui,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:800px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+nav .in{max-width:1060px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+nav a.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+nav a.brand img{width:34px;height:34px;border-radius:9px}
+nav .links{display:flex;gap:22px;align-items:center}
+nav .links a{color:var(--ink3);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--brand-light)}
+.btn{display:inline-block;background:linear-gradient(100deg,var(--brand),var(--brand-light));color:#fff;font-weight:700;
+padding:13px 26px;border-radius:12px;text-decoration:none;box-shadow:0 6px 30px rgba(255,0,238,.35)}
+.btn.ghost{background:var(--surface);border:1px solid var(--border);box-shadow:none;color:var(--ink2)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+header.hero{padding:80px 0 40px;position:relative;overflow:hidden}
+.glow{position:absolute;width:720px;height:720px;border-radius:50%;top:-380px;right:-220px;pointer-events:none;
+background:radial-gradient(circle,rgba(255,0,238,.18) 0%,rgba(255,0,238,0) 62%)}
+.crumb{font-size:14px;color:var(--ink3);margin-bottom:18px}
+.crumb a{color:var(--ink3);text-decoration:none}
+.byline{font-size:14.5px;color:var(--ink3);margin-top:16px}
+.byline b{color:var(--ink2)}
+h1{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(30px,4.8vw,46px);line-height:1.12;letter-spacing:-.5px}
+h2{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(23px,3.2vw,30px);line-height:1.2;margin:56px 0 16px}
+h3{font-family:'Clash Display',sans-serif;font-weight:600;font-size:19px;margin:30px 0 8px}
+p{margin-bottom:16px;color:var(--ink2)}
+a{color:var(--brand-light)}
+.answer{background:var(--brand-wash);border:1px solid rgba(255,0,238,.25);border-radius:14px;padding:20px 22px;margin:20px 0;color:var(--ink)}
+ul.list,ol.list{margin:0 0 18px 22px;color:var(--ink2)}
+ul.list li,ol.list li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14.5px}
+th,td{text-align:left;padding:11px 12px;border:1px solid var(--border);vertical-align:top}
+th{background:var(--surface);font-weight:700;color:var(--ink)}
+td{color:var(--ink2)}
+.twrap{overflow-x:auto}
+.tpl{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:20px 22px;margin:22px 0;font-size:15px;color:var(--ink2)}
+.tpl p{margin-bottom:8px}
+.tpl b{color:var(--ink)}
+.shot{margin:28px 0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--surface)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{font-size:13.5px;color:var(--ink3);padding:10px 16px;border-top:1px solid var(--border)}
+.verdict{font-size:15px;border-left:3px solid var(--brand);padding-left:14px;color:var(--ink2);margin:14px 0}
+.note{font-size:14px;color:var(--ink3)}
+.cta{margin:64px 0;background:linear-gradient(140deg,rgba(255,0,238,.16),rgba(70,224,255,.07));border:1px solid rgba(255,0,238,.3);
+border-radius:20px;padding:40px 32px;text-align:center}
+.cta h2{margin:0 0 12px}
+footer{border-top:1px solid var(--border);margin-top:80px;padding:34px 0;font-size:14px;color:var(--ink3)}
+footer .in{max-width:1060px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--ink3);text-decoration:none;margin-right:16px}
+@media(max-width:640px){nav .links a.hideS{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a class="brand" href="/"><img src="/assets/icon-192.png" alt="My Digital Sevak logo" /><span>My Digital Sevak</span></a>
+  <div class="links">
+    <a href="/agency-management-software/" class="hideS">Agency Software</a>
+    <a href="/features/instagram-scheduler/" class="hideS">Instagram Scheduler</a>
+    <a href="#demo" class="hideS" data-book-demo="blog-show-tds-deduction-on-invoice-nav">Book a demo</a>
+    <a class="btn" href="/app/#signup">Get started</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="glow"></div><div class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div>
+  <h1>How to Show TDS Deduction on an Invoice (India, 2026)</h1>
+  <p class="byline">By <b><a href="/about/" style="color:inherit;text-decoration:none">Nishant Singh</a></b>, founder of My Digital Sevak — written after running a social media agency across 63+ brands · Published <b>29 Nov 2026</b></p>
+</div></header>
+
+<main class="wrap">
+  <div class="answer">Don't reduce the invoice total for TDS. Your tax invoice shows the taxable value, GST and the full total, because that's your supply for GST. Below the total, add an information line, "Less: TDS @ 2% on taxable value", and then "Net payable". Calculate TDS on the value before GST, and keep the amount in words as the gross total.</div>
+
+  <p>The month-end conversation goes like this. You send a ₹59,000 invoice. The client pays ₹58,000. Your accounts person marks it "partly paid" and sends a reminder for ₹1,000. The client's accounts team replies, a little annoyed, that the ₹1,000 is TDS and they've already deposited it. Nobody is wrong, but the invoice didn't say it, so everyone wasted a week.</p>
+
+  <p>This guide is about the invoice itself: what to print, where, and how to record the money when it comes in short. For TDS rates and which section applies to which service, read our <a href="/blog/tds-on-digital-marketing-services/">TDS on digital marketing services guide</a> first. I run an agency, not a CA practice, so treat this as the practical version and confirm unusual cases with your CA.</p>
+
+  <h2>Should TDS be deducted on the invoice itself?</h2>
+  <p>No. Two different laws are at work, and they don't mix on the invoice:</p>
+  <ul class="list">
+    <li><b>GST</b> decides what your tax invoice must show: the value of the service, the GST on it and the total. That total goes into your GSTR-1 and into the client's input credit. If you print ₹58,000 as the total, your invoice no longer matches the GST you charged.</li>
+    <li><b>Income tax</b> makes the client deduct TDS when they pay or credit you. It's an advance payment of <i>your</i> income tax, deposited against your PAN. It doesn't change what the service was worth.</li>
+  </ul>
+  <p>So the TDS line is information, not a deduction. It tells the client's accounts team how much you expect, and it tells your own team why the payment is short. Billing software usually works the same way; <a href="https://www.zoho.com/in/invoice/help/settings/gst-tds.html" rel="nofollow noopener" target="_blank">Zoho's help docs</a>, for example, note that a GST TDS deduction isn't applied to the invoice total and is recorded when the payment comes in.</p>
+
+  <h2>What should an invoice with TDS look like?</h2>
+  <p>Here's the totals block of a monthly retainer invoice for a client in the same state, with TDS at 2%:</p>
+
+  <div class="twrap">
+  <table>
+    <tr><th>Line</th><th>Amount</th><th>Why it's there</th></tr>
+    <tr><td>Social media management, November 2026 (SAC 998361)</td><td>₹50,000</td><td>The service</td></tr>
+    <tr><td><b>Taxable value</b></td><td><b>₹50,000</b></td><td>TDS is worked out on this figure</td></tr>
+    <tr><td>CGST @ 9%</td><td>₹4,500</td><td>Shown separately, so no TDS on it</td></tr>
+    <tr><td>SGST @ 9%</td><td>₹4,500</td><td>Shown separately, so no TDS on it</td></tr>
+    <tr><td><b>Invoice total</b></td><td><b>₹59,000</b></td><td>Your GST supply; goes in GSTR-1</td></tr>
+    <tr><td>Less: TDS @ 2% on ₹50,000 (deducted by client)</td><td>− ₹1,000</td><td>Information only</td></tr>
+    <tr><td><b>Net payable</b></td><td><b>₹58,000</b></td><td>What you expect in your bank</td></tr>
+    <tr><td>Amount in words</td><td colspan="2">Rupees Fifty-Nine Thousand Only (the invoice total, not the net)</td></tr>
+  </table>
+  </div>
+
+  <p>Why TDS is ₹1,000 and not ₹1,180: <a href="https://cleartax.in/s/no-tds-on-gst" rel="nofollow noopener" target="_blank">CBDT Circular 23/2017</a> says that where GST is shown separately on the invoice, TDS is deducted on the amount excluding GST. That's why the GST lines must be separate. One lump-sum figure invites the client to deduct on the whole thing.</p>
+  <p>Which rate to print depends on what you're billing. Most agency retainers are treated as contract work, at 1% if you're an individual or HUF and 2% for a firm, LLP or company; professional fees go at 10%. Since 1 April 2026 these sit under Section 393 of the Income-tax Act, 2025 instead of 194C and 194J. The full table is in our <a href="/blog/tds-on-digital-marketing-services/">TDS guide</a>. If you aren't sure which rate your client will use, ask their accounts team before the first invoice, not after the first short payment.</p>
+  <div class="verdict">The invoice total is for GST. The net payable is for the client's accounts team. Print both, and never swap them.</div>
+
+  <h2>How do you record the payment when it comes in short?</h2>
+  <p>When ₹58,000 arrives against the ₹59,000 invoice, the invoice is <b>paid in full</b>. Record it as two parts:</p>
+  <ol class="list">
+    <li><b>₹58,000 received</b> in the bank.</li>
+    <li><b>₹1,000 as TDS receivable</b>, an amount the tax department owes you, which you claim against your income tax.</li>
+  </ol>
+  <p>Together they settle the client's ₹59,000. Accounting systems book it this way: Microsoft's <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/india/tds-calculation-for-customer" rel="nofollow noopener" target="_blank">Business Central India guide</a> credits the customer for the gross amount, with the bank and a TDS receivable account taking the two parts. What you must not do is leave ₹1,000 open as "balance due". Do that across twenty clients and your outstanding report is full of money nobody owes you.</p>
+  <p>Then close the loop every quarter:</p>
+  <ul class="list">
+    <li>Check that each client's TDS shows in your Form 26AS or AIS. It only appears after the client files their TDS return.</li>
+    <li>Collect the quarterly TDS certificate from each client.</li>
+    <li>If the deduction doesn't show, chase that client now. At filing time it's too late to argue.</li>
+  </ul>
+
+  <h2>What about GST TDS from government clients?</h2>
+  <p>If you work for a government department, a local body, a government agency or certain PSUs, you may see a <i>second</i> deduction. Under Section 51 of the CGST Act, these clients deduct GST TDS of 2% (1% CGST + 1% SGST, or 2% IGST) when the value of a contract is above ₹2.5 lakh, excluding GST (<a href="https://cbic-gst.gov.in/hindi/pdf/e-version-gst-fliers/eflier-TDS-mechanism21062017.pdf" rel="nofollow noopener" target="_blank">CBIC flyer on GST TDS</a>, <a href="https://taxguru.in/goods-and-service-tax/section-51-gst-act-deduction-tds-specified-persons.html" rel="nofollow noopener" target="_blank">TaxGuru</a>). They file it in GSTR-7, and the amount shows on your GST portal for you to accept. Once accepted, it's credited to your electronic cash ledger, and you use it to pay GST.</p>
+
+  <div class="tpl">
+    <p><b>Example.</b> A government tourism board signs a ₹3,00,000 + 18% GST campaign with your company. Invoice total: ₹3,54,000.</p>
+    <p>Income-tax TDS @ 2% on ₹3,00,000 = ₹6,000. GST TDS @ 2% on ₹3,00,000 = ₹6,000. Net received: ₹3,42,000.</p>
+    <p>On the invoice, show both as separate information lines below the total, each with its own label. They go to different places: one against your PAN, the other into your GST cash ledger.</p>
+  </div>
+
+  <p>Private companies don't deduct GST TDS, so most agency invoices only ever carry the income-tax line.</p>
+
+  <h2>Five TDS invoice mistakes agencies make</h2>
+  <ol class="list">
+    <li><b>Printing the net amount as the invoice total.</b> Your GSTR-1 and the client's input credit stop matching the GST you charged.</li>
+    <li><b>Showing GST and the fee as one figure.</b> The client deducts TDS on the GST too, and you lose 18% more than you should.</li>
+    <li><b>Issuing a credit note for the TDS.</b> That cuts your sale and your GST. TDS is your tax, not a discount.</li>
+    <li><b>Marking the invoice as partly paid</b> and sending reminders for money that has already gone to the tax department.</li>
+    <li><b>Never checking 26AS.</b> A client who deducts but doesn't deposit has kept your money, and you only find out if you look.</li>
+  </ol>
+
+  <h2>How we handle TDS in our own invoices</h2>
+  <p>In <a href="/features/gst-invoicing/">My Digital Sevak's GST invoicing</a>, every invoice has a TDS rate field. It defaults to 2% when the client has a GSTIN and 0% when they don't, and you can change it per invoice. TDS is calculated on the taxable value, never on GST. The invoice PDF prints the total first, then "Less: TDS @ 2%" and "Net receivable" underneath, and the amount in words stays the gross total. The balance due, the invoice email's "total after TDS" and the Razorpay pay button in the client's portal all use the amount net of TDS, so a client who pays the net amount settles the invoice. For the CA, there's a monthly TDS register (invoice, client, PAN, TDS deducted, net receivable) and a ledger CSV with every GST and TDS field.</p>
+
+  <figure class="shot">
+  <img src="/assets/dark-settings.png" alt="Agency dashboard workspace where GST invoices show the TDS deduction and net payable for each client" loading="lazy" />
+  <figcaption>The agency workspace in My Digital Sevak, where billing, TDS and GST sit next to clients and calendars.</figcaption>
+  </figure>
+
+  <p>What it doesn't do, to be straight: it doesn't check your Form 26AS for you, and GST TDS from government clients isn't a separate field. We record those by hand with our CA. If your clients pay by payment link, our guide to <a href="/blog/razorpay-payment-link-invoices/">Razorpay payment links for invoices</a> shows how to set the link amount net of TDS. Agencies we work with in <a href="/agencies/lucknow/">Lucknow</a> and Dehradun, where a lot of clients are institutions, see the government case most often.</p>
+
+  <h2>Frequently asked questions</h2>
+
+  <h3>Should TDS be deducted from the invoice total?</h3>
+  <p>No. The invoice total stays the full taxable value plus GST, because that is the value of your supply and what goes into GSTR-1. TDS is deducted by the client when they pay. You can show it below the total as an information line, followed by the net amount you expect to receive.</p>
+
+  <h3>Is TDS calculated on the GST-inclusive amount?</h3>
+  <p>No, provided GST is shown separately on the invoice. CBDT Circular 23/2017 says TDS applies to the amount excluding the GST component. On a ₹50,000 + 18% GST invoice, TDS at 2% is ₹1,000, not ₹1,180. If your invoice shows one lump sum, the client may deduct on the whole amount.</p>
+
+  <h3>Should I issue a credit note when the client pays less because of TDS?</h3>
+  <p>No. A credit note reduces the value of your supply and your GST, but TDS is not a discount. It is your income tax, paid to the government on your behalf. Record the payment as the amount received plus a TDS receivable, which together settle the invoice in full.</p>
+
+  <p class="note">Sources checked on 29 November 2026: CBDT Circular 23/2017 (ClearTax summary), CGST Act Section 51 (CBIC flyer, TaxGuru), Zoho Invoice help on GST TDS, and Microsoft Business Central's India TDS guide. This is general information for agencies, not tax advice; confirm your own case with your CA.</p>
+
+  <div class="cta">
+    <h2>Invoices that know about TDS</h2>
+    <p>GST invoices with the TDS line and net payable printed for you, balances net of TDS, a monthly TDS register for your CA and Razorpay in the client's portal, in one <a href="/agency-management-software/">agency workspace</a>. From ₹999/month. Try it free for 3 days, no card needed, with a 7-day money-back guarantee.</p>
+    <div class="cta-row"><a class="btn" href="/app/#signup">Get started</a><a href="#demo" class="btn ghost" data-book-demo="blog-show-tds-deduction-on-invoice-cta">Book a demo</a></div>
+  </div>
+<!-- related:start -->
+  <section class="related" style="margin-top:48px;padding-top:28px;border-top:1px solid var(--border)">
+    <h2 style="margin-top:0">Related guides</h2>
+    <ul style="padding-left:20px">
+    <li><a href="/blog/client-portal-social-media-agency/">Client Portal for a Social Media Agency: What to Show</a></li>
+    <li><a href="/blog/invoice-software-digital-marketing-agency-india/">Invoice Software for a Digital Marketing Agency in India</a></li>
+    <li><a href="/blog/proforma-invoice-vs-tax-invoice-agency/">Proforma Invoice vs Tax Invoice: A GST Guide for Agencies</a></li>
+    <li><a href="/blog/lut-export-services-invoice-agency/">LUT Export of Services Invoice: A Guide for Indian Agencies</a></li>
+    </ul>
+  </section>
+<!-- related:end -->
+</main>
+
+<footer><div class="in">
+  <span>© 2026 Advance Media Solution · Rudrapur, Uttarakhand</span>
+  <span>
+    <a href="/">Home</a><a href="/agency-management-software/">Agency Management Software</a>
+    <a href="/features/instagram-scheduler/">Instagram Scheduler</a>
+    <a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+  </span>
+</div></footer>
+<script src="/app/demo.js?v=1" defer></script>
+<script src="/assets/buybar.js?v=1" defer></script>
+</body>
+</html>

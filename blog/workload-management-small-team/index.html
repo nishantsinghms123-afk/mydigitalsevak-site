@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BSGKNS7J31"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BSGKNS7J31');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Workload Management for a Small Team: A Weekly System</title>
+<meta name="description" content="Workload management for a small team: count capacity in hours, plan to 80%, run a 20-minute weekly check and rebalance before anyone burns out." />
+<link rel="canonical" href="https://mydigitalsevak.in/blog/workload-management-small-team/" />
+<meta name="theme-color" content="#0A0A0B" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<meta property="og:title" content="Workload Management for a Small Team: A Weekly System" />
+<meta property="og:description" content="How a small agency team sees who is overloaded before deadlines slip: weighted capacity, an 80% planning line, a 20-minute Monday check and a clear order for rebalancing." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://mydigitalsevak.in/blog/workload-management-small-team/" />
+<meta property="og:site_name" content="My Digital Sevak" />
+<meta property="og:image" content="https://mydigitalsevak.in/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Workload Management for a Small Team: A Weekly System" />
+<meta name="twitter:image" content="https://mydigitalsevak.in/assets/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Workload Management for a Small Team: A Weekly System",
+  "description": "Workload management for a small team: count capacity in hours, plan to 80%, run a 20-minute weekly check and rebalance before anyone burns out.",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": { "@type": "Person", "name": "Nishant Singh", "url": "https://mydigitalsevak.in/about/", "jobTitle": "Founder, My Digital Sevak" },
+  "publisher": { "@type": "Organization", "name": "My Digital Sevak", "logo": { "@type": "ImageObject", "url": "https://mydigitalsevak.in/assets/icon-512.png" } },
+  "mainEntityOfPage": "https://mydigitalsevak.in/blog/workload-management-small-team/",
+  "image": "https://mydigitalsevak.in/assets/og-image.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mydigitalsevak.in/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mydigitalsevak.in/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "Workload Management for a Small Team", "item": "https://mydigitalsevak.in/blog/workload-management-small-team/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a healthy workload for one person on a small team?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Plan about 80% of their working hours and leave the rest empty. In a 6-day, 8-hour week that means roughly 38 planned hours, not 48. The empty 20% absorbs client changes, calls and the task that took longer than expected. If someone is planned above 100% for two weeks running, move work before they say anything." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should a small team measure workload in tasks or hours?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Hours, or weighted tasks if nobody will estimate hours. Counting tasks treats a 45-second reel and a single story frame as equal, so one person looks light while drowning. Give each common job a rough hour value, check it against real weeks for a month, and adjust it." }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should you review team workload?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Once a week for twenty minutes, before the week starts, plus a two-minute glance each morning. The weekly check moves work around; the daily glance catches a sick day or a client rush. Monthly reviews come too late, because by then the deadlines have already slipped." }
+    }
+  ]
+}
+</script>
+<!-- Fontshare: Clash Display + Satoshi -->
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#0A0A0B;--bg2:#0E0E11;--surface:rgba(255,255,255,.03);--border:rgba(255,255,255,.09);
+--ink:#F4F4F6;--ink2:rgba(255,255,255,.82);--ink3:rgba(255,255,255,.6);
+--brand:#ff00ee;--brand-light:#FF66F5;--brand-wash:rgba(255,0,238,.12);--cyan:#46E0FF}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Satoshi',system-ui,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:800px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+nav .in{max-width:1060px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+nav a.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+nav a.brand img{width:34px;height:34px;border-radius:9px}
+nav .links{display:flex;gap:22px;align-items:center}
+nav .links a{color:var(--ink3);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--brand-light)}
+.btn{display:inline-block;background:linear-gradient(100deg,var(--brand),var(--brand-light));color:#fff;font-weight:700;
+padding:13px 26px;border-radius:12px;text-decoration:none;box-shadow:0 6px 30px rgba(255,0,238,.35)}
+.btn.ghost{background:var(--surface);border:1px solid var(--border);box-shadow:none;color:var(--ink2)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+header.hero{padding:80px 0 40px;position:relative;overflow:hidden}
+.glow{position:absolute;width:720px;height:720px;border-radius:50%;top:-380px;right:-220px;pointer-events:none;
+background:radial-gradient(circle,rgba(255,0,238,.18) 0%,rgba(255,0,238,0) 62%)}
+.crumb{font-size:14px;color:var(--ink3);margin-bottom:18px}
+.crumb a{color:var(--ink3);text-decoration:none}
+.byline{font-size:14.5px;color:var(--ink3);margin-top:16px}
+.byline b{color:var(--ink2)}
+h1{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(30px,4.8vw,46px);line-height:1.12;letter-spacing:-.5px}
+h2{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(23px,3.2vw,30px);line-height:1.2;margin:56px 0 16px}
+h3{font-family:'Clash Display',sans-serif;font-weight:600;font-size:19px;margin:30px 0 8px}
+p{margin-bottom:16px;color:var(--ink2)}
+a{color:var(--brand-light)}
+.answer{background:var(--brand-wash);border:1px solid rgba(255,0,238,.25);border-radius:14px;padding:20px 22px;margin:20px 0;color:var(--ink)}
+ul.list,ol.list{margin:0 0 18px 22px;color:var(--ink2)}
+ul.list li,ol.list li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14.5px}
+th,td{text-align:left;padding:11px 12px;border:1px solid var(--border);vertical-align:top}
+th{background:var(--surface);font-weight:700;color:var(--ink)}
+td{color:var(--ink2)}
+.twrap{overflow-x:auto}
+.shot{margin:28px 0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--surface)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{font-size:13.5px;color:var(--ink3);padding:10px 16px;border-top:1px solid var(--border)}
+.note{font-size:14px;color:var(--ink3)}
+.cta{margin:64px 0;background:linear-gradient(140deg,rgba(255,0,238,.16),rgba(70,224,255,.07));border:1px solid rgba(255,0,238,.3);
+border-radius:20px;padding:40px 32px;text-align:center}
+.cta h2{margin:0 0 12px}
+footer{border-top:1px solid var(--border);margin-top:80px;padding:34px 0;font-size:14px;color:var(--ink3)}
+footer .in{max-width:1060px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--ink3);text-decoration:none;margin-right:16px}
+@media(max-width:640px){nav .links a.hideS{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a class="brand" href="/"><img src="/assets/icon-192.png" alt="My Digital Sevak logo" /><span>My Digital Sevak</span></a>
+  <div class="links">
+    <a href="/agency-management-software/" class="hideS">Agency Software</a>
+    <a href="/features/instagram-scheduler/" class="hideS">Instagram Scheduler</a>
+    <a href="#demo" class="hideS" data-book-demo="blog-workload-management-small-team-nav">Book a demo</a>
+    <a class="btn" href="/app/#signup">Get started</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="glow"></div><div class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div>
+  <h1>Workload Management for a Small Team: See Who Is Overloaded Before They Burn Out</h1>
+  <p class="byline">By <b><a href="/about/" style="color:inherit;text-decoration:none">Nishant Singh</a></b>, founder of My Digital Sevak — written after running a social media agency across 63+ brands · Published <b>1 Dec 2026</b></p>
+</div></header>
+
+<main class="wrap">
+  <div class="answer"><b>Short answer:</b> workload management for a small team means knowing each person's real capacity in hours, planning only about 80% of it, and checking the coming week every Monday before work starts. When someone is over the line, move work in a fixed order: to someone with room, to a later date, out of scope, and only then into overtime.</div>
+
+  <p>On a team of five or eight, nobody looks overloaded from the outside. Everyone is online, everyone replies on WhatsApp, and the work mostly goes out. Then your best designer quietly takes a "family function" week off, or the reel editor starts missing deadlines that she never used to miss, and you find out she has been carrying twice the load of the person next to her for two months.</p>
+  <p>Small teams don't have a resource manager or a PMO. The founder or one account manager hands out work from memory, and memory always assumes everyone is free. This post is the system we use instead. It takes about twenty minutes a week. It's different from the question of <a href="/blog/how-many-clients-social-media-manager-handle/">how many clients one person can handle</a>: that sets the ceiling when you hire, and this is how you keep each week under it.</p>
+
+  <h2>What is workload management, and how is it different from task management?</h2>
+  <p>Task management answers "what needs doing and by when". Workload management answers "can the people we've given it to actually do it in that time". Teamwork draws a similar line between resource management, which decides who and what is available, and <a href="https://www.teamwork.com/blog/workload-management" rel="noopener" target="_blank">workload management</a>, which decides how that capacity gets used day to day.</p>
+  <p>Most small teams have the first and not the second. Every task has a due date and an owner, so the list looks under control. But nobody adds up what lands on one person's Thursday. That sum is the whole job.</p>
+
+  <h2>How do you know someone on your team is overloaded?</h2>
+  <p>By the time someone says "I'm overloaded", they've usually been overloaded for weeks. Indians in small offices especially don't say it to the founder. Watch for these instead:</p>
+  <div class="twrap"><table>
+    <thead><tr><th>Signal</th><th>What it looks like</th><th>What to check</th></tr></thead>
+    <tbody>
+      <tr><td>Planned hours over capacity</td><td>Next week's tasks add up to more than their working hours</td><td>Sum of estimates per person, per week</td></tr>
+      <tr><td>Due dates bunching up</td><td>Six tasks due on one day, nothing on two others</td><td>The day-by-day view, not just the weekly total</td></tr>
+      <tr><td>Work arriving late in the status</td><td>Posts move to "in review" at 9 pm, or on Sunday</td><td>Time stamps on status changes</td></tr>
+      <tr><td>First-round quality dropping</td><td>More revision rounds from a person who used to get it right first time</td><td>Revisions per post, by maker</td></tr>
+      <tr><td>One name on every urgent task</td><td>"Just give it to her, she's fast"</td><td>Who received last-minute work this month</td></tr>
+      <tr><td>Leave never taken</td><td>Nobody can be spared, so nobody goes</td><td>Leave balance against the calendar</td></tr>
+    </tbody>
+  </table></div>
+  <p>The first two you can see before the week starts. The rest are lagging signals: they tell you the plan was already wrong. If you only watch the lagging ones, you'll always be one burnout behind.</p>
+
+  <h2>How do you measure capacity in a creative team?</h2>
+  <p>Not by counting tasks. A task count treats a 45-second reel and a single story frame as the same thing, so the editor with four reels looks "lighter" than the designer with nine stories. Use hours. If your team won't estimate hours for every task, use weighted tasks: give each common job a rough hour value once, and count in those.</p>
+  <p>Here's the starting table we use for a social media team. These are our own rough numbers, not an industry standard. Track real weeks for a month and adjust them to your team.</p>
+  <div class="twrap"><table>
+    <thead><tr><th>Job</th><th>Planning value</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Single static post</td><td>1.5 h</td><td>Design, one internal check, export</td></tr>
+      <tr><td>Carousel, 6–8 slides</td><td>3 h</td><td>Copy layout plus slide-by-slide design</td></tr>
+      <tr><td>Reel edit from shot footage</td><td>3–4 h</td><td>Selecting clips, cutting, text, music, export</td></tr>
+      <tr><td>Revision round</td><td>0.5–1 h</td><td>Always estimate one per post; most get one</td></tr>
+      <tr><td>Half-day shoot</td><td>5 h</td><td>Travel and setup count, not just shooting</td></tr>
+      <tr><td>Client call or review meeting</td><td>1 h</td><td>Prep and follow-up notes included</td></tr>
+    </tbody>
+  </table></div>
+  <p>Then work out each person's capacity. In a six-day week of eight hours that's 48 hours on paper. Take out leave and office holidays for that week, and the hours they spend on things that aren't tasks: calls, internal meetings, helping a junior.</p>
+
+  <h2>Why plan only 80% of each person's time?</h2>
+  <p>Because the other 20% gets used anyway, by things you can't plan: the client who wants the Diwali post changed on the day, the file that won't export, the call that runs long. Toggl's <a href="https://toggl.com/blog/capacity-planning" rel="noopener" target="_blank">capacity planning guide</a> calls 80% a realistic target for exactly that reason. Capterra quotes Gartner analyst Robert Handler putting the <a href="https://www.capterra.com/resources/optimal-resource-utilization-for-smbs/" rel="noopener" target="_blank">sweet spot at 70–80%</a>, with waiting times climbing steeply above 80%. Anyone who has watched a queue of posts pile up behind one busy designer has seen that curve.</p>
+  <p>So in our 48-hour week, plan about 38 hours. If that feels wasteful, look at last month: the "spare" hours were spent, just not on what you planned.</p>
+
+  <h2>The 20-minute Monday workload check</h2>
+  <p>Do this before the week starts, with whoever hands out work. Not in a team meeting: it's faster with one or two people, and nobody has to defend their load in public.</p>
+  <ol class="list">
+    <li><b>Open the week by person and day.</b> Not the task list. You need a grid: people down the side, days across the top.</li>
+    <li><b>Check every person's total against their 80% line.</b> Anyone over 100% gets fixed today. Anyone between 80% and 100% gets nothing new this week.</li>
+    <li><b>Look at single days, not just the week.</b> A designer at 70% for the week with everything due on Friday is still overloaded on Friday.</li>
+    <li><b>Find the unassigned and unestimated tasks.</b> An unassigned post is someone's surprise on Wednesday. An unestimated task hides its load.</li>
+    <li><b>Check leave and holidays.</b> Someone off on Thursday has five days of capacity, not six.</li>
+    <li><b>Rebalance</b>, using the order in the next section.</li>
+    <li><b>Tell people what changed</b>, in one message, so nobody finds a task gone or added without a word.</li>
+  </ol>
+  <p>Then take a two-minute look each morning for sick days and client rushes. That's it. A monthly review is too late: the deadlines it would have saved have already slipped. Our post on <a href="/blog/missed-deadlines-social-media-agency/">missed deadlines in a social media agency</a> covers what the slipped ones cost.</p>
+
+  <h2>How do you rebalance work without dropping quality?</h2>
+  <p>Always in this order. Each step is cheaper than the one after it.</p>
+  <ol class="list">
+    <li><b>Move it to someone with room.</b> Only if they have the skill; a static designer isn't a reel editor. This is where cross-training one person per skill pays off.</li>
+    <li><b>Move the making day, not the posting day.</b> A post going live on the 20th doesn't have to be made on the 17th. Shifting work inside the window costs the client nothing.</li>
+    <li><b>Ask the client to move it.</b> Clients agree more often than you'd think, if you ask early and give a reason. "Can the product launch reel go Tuesday instead of Saturday? The shoot footage arrives Friday" is an easy yes.</li>
+    <li><b>Cut what isn't in scope.</b> That extra story set the client asked for on WhatsApp was never in the retainer. Overload is often scope creep that nobody priced.</li>
+    <li><b>Overtime, last and paid.</b> If you need it more than one week a month, you don't have a workload problem. You need another person, or fewer clients.</li>
+  </ol>
+  <p>One rule over all of these: don't keep giving the extra work to your fastest person. That's how you lose them.</p>
+
+  <h2>What does burnout look like before it's too late?</h2>
+  <p>The WHO describes <a href="https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases" rel="noopener" target="_blank">burn-out as an occupational phenomenon</a> resulting from chronic workplace stress that hasn't been successfully managed, with three dimensions: exhaustion, growing mental distance or cynicism about the job, and reduced professional efficacy. In a small creative team those show up as a designer who stops suggesting ideas, an editor who answers "ok" to everything, and work that's technically on time but flat.</p>
+  <p>You won't fix that with a pizza party. You fix it with the Monday check, done every week, so that the load stays where people can carry it. And when you measure output, measure it fairly; we wrote about <a href="/blog/track-designer-productivity/">tracking designer productivity without surveillance</a>.</p>
+
+  <figure class="shot">
+  <img src="/assets/app-workload.webp" alt="Workload management view for a small team showing each member's tasks by day for the week, with weekly totals and capacity" loading="lazy" />
+  <figcaption>The Workload view: people down the side, days across the top, week totals on the right. Switch between task counts and hours, and drag a task to another person or day.</figcaption>
+  </figure>
+
+  <h2>How the Workload view works in My Digital Sevak</h2>
+  <p>We built the Monday check into our <a href="/agency-management-software/">agency management software</a> because we were doing it on a whiteboard. Every post, shoot and to-do is a task, and the Workload view shows them as that people-by-days grid:</p>
+  <ul class="list">
+    <li><b>Tasks or hours.</b> In Tasks mode, each person's week is compared with the weekly limit you set for them under Team settings. In Hours mode, their time estimates are compared with the workspace's working hours per day (8 by default), counting only working days, so Sundays and office holidays you've marked show as off.</li>
+    <li><b>Colour at the 80% line.</b> A person's week total turns amber at 80% of capacity and red above 100%; in Hours mode each day is coloured the same way. Tasks without an estimate are counted and flagged, so they don't hide.</li>
+    <li><b>Drag to rebalance.</b> Drag a task to another person to reassign it, or to another day to change its due date. Unassigned tasks get their own row.</li>
+    <li><b>Posts land on the making day.</b> A post made ahead of its posting date is due on its making day (we use two working days before it goes live), so the load you see is the load your makers actually carry. When it's approved, the <a href="/features/instagram-scheduler/">Instagram scheduler</a> publishes it on the posting day.</li>
+  </ul>
+  <p>The same tasks also show as a list, a <a href="/blog/kanban-board-content-team/">board</a>, a calendar and a Gantt chart. The Workload view is the one to open on Monday morning.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What is a healthy workload for one person on a small team?</h3>
+  <p>Plan about 80% of their working hours and leave the rest empty. In a 6-day, 8-hour week that means roughly 38 planned hours, not 48. The empty 20% absorbs client changes, calls and the task that took longer than expected. If someone is planned above 100% for two weeks running, move work before they say anything.</p>
+  <h3>Should a small team measure workload in tasks or hours?</h3>
+  <p>Hours, or weighted tasks if nobody will estimate hours. Counting tasks treats a 45-second reel and a single story frame as equal, so one person looks light while drowning. Give each common job a rough hour value, check it against real weeks for a month, and adjust it.</p>
+  <h3>How often should you review team workload?</h3>
+  <p>Once a week for twenty minutes, before the week starts, plus a two-minute glance each morning. The weekly check moves work around; the daily glance catches a sick day or a client rush. Monthly reviews come too late, because by then the deadlines have already slipped.</p>
+
+  <h2>Sources</h2>
+  <p class="note">Checked on 1 December 2026: <a href="https://toggl.com/blog/capacity-planning" rel="noopener" target="_blank">Toggl, capacity planning</a>; <a href="https://www.capterra.com/resources/optimal-resource-utilization-for-smbs/" rel="noopener" target="_blank">Capterra, optimal resource utilization for SMBs</a>; <a href="https://www.teamwork.com/blog/workload-management" rel="noopener" target="_blank">Teamwork, workload management</a>; <a href="https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases" rel="noopener" target="_blank">WHO, burn-out an occupational phenomenon</a>. Running a small team in <a href="/agencies/dehradun/">Dehradun</a> or anywhere else? Start with next Monday's check.</p>
+
+  <div class="cta">
+    <h2>See next week's load before it lands</h2>
+    <p>Workload by person and day, drag-to-reassign, client approvals and auto-publishing in one <a href="/agency-management-software/">agency workspace</a>. From ₹999/month. Try it free for 3 days, no card needed, with a 7-day money-back guarantee.</p>
+    <div class="cta-row"><a class="btn" href="/app/#signup">Get started</a><a href="#demo" class="btn ghost" data-book-demo="blog-workload-management-small-team-cta">Book a demo</a></div>
+  </div>
+<!-- related:start -->
+  <section class="related" style="margin-top:48px;padding-top:28px;border-top:1px solid var(--border)">
+    <h2 style="margin-top:0">Related guides</h2>
+    <ul style="padding-left:20px">
+    <li><a href="/blog/cash-flow-management-small-agency-india/">Cash Flow Management for a Small Agency in India</a></li>
+    <li><a href="/blog/social-media-marketing-small-business-india/">Social Media Marketing for Small Business in India (2026)</a></li>
+    <li><a href="/blog/small-indian-agencies-compete-big-agencies/">How Small Indian Agencies Compete With Big Agencies</a></li>
+    <li><a href="/blog/how-much-charge-social-media-management-india/">How Much to Charge for Social Media Management (India 2026)</a></li>
+    </ul>
+  </section>
+<!-- related:end -->
+</main>
+
+<footer><div class="in">
+  <span>© 2026 Advance Media Solution · Rudrapur, Uttarakhand</span>
+  <span>
+    <a href="/">Home</a><a href="/agency-management-software/">Agency Management Software</a>
+    <a href="/features/instagram-scheduler/">Instagram Scheduler</a>
+    <a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+  </span>
+</div></footer>
+<script src="/app/demo.js?v=1" defer></script>
+<script src="/assets/buybar.js?v=1" defer></script>
+</body>
+</html>
