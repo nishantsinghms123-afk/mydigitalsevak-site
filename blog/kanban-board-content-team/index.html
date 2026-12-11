@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BSGKNS7J31"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BSGKNS7J31');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Kanban Board for a Content Team: Columns That Work</title>
+<meta name="description" content="How to set up a kanban board for a content team: columns that match post statuses, exit rules, WIP limits per maker, swimlanes and a 10-minute daily walk." />
+<link rel="canonical" href="https://mydigitalsevak.in/blog/kanban-board-content-team/" />
+<meta name="theme-color" content="#0A0A0B" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<meta property="og:title" content="Kanban Board for a Content Team: Columns That Work" />
+<meta property="og:description" content="One column per handoff, an exit rule for each, a cap on work in production and Posted as the last column. The kanban setup we run for a social media content team." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://mydigitalsevak.in/blog/kanban-board-content-team/" />
+<meta property="og:site_name" content="My Digital Sevak" />
+<meta property="og:image" content="https://mydigitalsevak.in/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kanban Board for a Content Team: Columns That Work" />
+<meta name="twitter:image" content="https://mydigitalsevak.in/assets/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Kanban Board for a Content Team: Columns That Work",
+  "description": "How to set up a kanban board for a content team: columns that match post statuses, exit rules, WIP limits per maker, swimlanes and a 10-minute daily walk.",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "author": { "@type": "Person", "name": "Nishant Singh", "url": "https://mydigitalsevak.in/about/", "jobTitle": "Founder, My Digital Sevak" },
+  "publisher": { "@type": "Organization", "name": "My Digital Sevak", "logo": { "@type": "ImageObject", "url": "https://mydigitalsevak.in/assets/icon-512.png" } },
+  "mainEntityOfPage": "https://mydigitalsevak.in/blog/kanban-board-content-team/",
+  "image": "https://mydigitalsevak.in/assets/og-image.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mydigitalsevak.in/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mydigitalsevak.in/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "Kanban Board for a Content Team", "item": "https://mydigitalsevak.in/blog/kanban-board-content-team/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What columns should a content team kanban board have?",
+      "acceptedAnswer": { "@type": "Answer", "text": "One column per handoff: Briefed, In production, In review, With client, Changes, Approved, Scheduled and Posted. Each column should mean a different person is now responsible. If two columns have the same owner and the same next step, merge them; if one column hides two owners, split it." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good WIP limit for a content team?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Start at two or three posts per maker in the In production column and one or two per reviewer in In review. Keep it low at first so bottlenecks show up, then adjust after a few weeks. Don't limit the With client column; you can't control it, so flag cards that wait too long instead." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should each client have its own kanban board?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Fifteen boards means nobody sees the whole week. Keep one board for all content, use the client as a swimlane or a filter, and let each maker filter to their own cards. A per-client view is useful for the account manager, but it should be a filtered view of the same board." }
+    }
+  ]
+}
+</script>
+<!-- Fontshare: Clash Display + Satoshi -->
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#0A0A0B;--bg2:#0E0E11;--surface:rgba(255,255,255,.03);--border:rgba(255,255,255,.09);
+--ink:#F4F4F6;--ink2:rgba(255,255,255,.82);--ink3:rgba(255,255,255,.6);
+--brand:#ff00ee;--brand-light:#FF66F5;--brand-wash:rgba(255,0,238,.12);--cyan:#46E0FF}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Satoshi',system-ui,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:800px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+nav .in{max-width:1060px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+nav a.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+nav a.brand img{width:34px;height:34px;border-radius:9px}
+nav .links{display:flex;gap:22px;align-items:center}
+nav .links a{color:var(--ink3);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--brand-light)}
+.btn{display:inline-block;background:linear-gradient(100deg,var(--brand),var(--brand-light));color:#fff;font-weight:700;
+padding:13px 26px;border-radius:12px;text-decoration:none;box-shadow:0 6px 30px rgba(255,0,238,.35)}
+.btn.ghost{background:var(--surface);border:1px solid var(--border);box-shadow:none;color:var(--ink2)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+header.hero{padding:80px 0 40px;position:relative;overflow:hidden}
+.glow{position:absolute;width:720px;height:720px;border-radius:50%;top:-380px;right:-220px;pointer-events:none;
+background:radial-gradient(circle,rgba(255,0,238,.18) 0%,rgba(255,0,238,0) 62%)}
+.crumb{font-size:14px;color:var(--ink3);margin-bottom:18px}
+.crumb a{color:var(--ink3);text-decoration:none}
+.byline{font-size:14.5px;color:var(--ink3);margin-top:16px}
+.byline b{color:var(--ink2)}
+h1{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(30px,4.8vw,46px);line-height:1.12;letter-spacing:-.5px}
+h2{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(23px,3.2vw,30px);line-height:1.2;margin:56px 0 16px}
+h3{font-family:'Clash Display',sans-serif;font-weight:600;font-size:19px;margin:30px 0 8px}
+p{margin-bottom:16px;color:var(--ink2)}
+a{color:var(--brand-light)}
+.answer{background:var(--brand-wash);border:1px solid rgba(255,0,238,.25);border-radius:14px;padding:20px 22px;margin:20px 0;color:var(--ink)}
+ul.list,ol.list{margin:0 0 18px 22px;color:var(--ink2)}
+ul.list li,ol.list li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14.5px}
+th,td{text-align:left;padding:11px 12px;border:1px solid var(--border);vertical-align:top}
+th{background:var(--surface);font-weight:700;color:var(--ink)}
+td{color:var(--ink2)}
+.twrap{overflow-x:auto}
+.shot{margin:28px 0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--surface)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{font-size:13.5px;color:var(--ink3);padding:10px 16px;border-top:1px solid var(--border)}
+.verdict{font-size:15px;border-left:3px solid var(--brand);padding-left:14px;color:var(--ink2);margin:14px 0}
+.note{font-size:14px;color:var(--ink3)}
+.cta{margin:64px 0;background:linear-gradient(140deg,rgba(255,0,238,.16),rgba(70,224,255,.07));border:1px solid rgba(255,0,238,.3);
+border-radius:20px;padding:40px 32px;text-align:center}
+.cta h2{margin:0 0 12px}
+footer{border-top:1px solid var(--border);margin-top:80px;padding:34px 0;font-size:14px;color:var(--ink3)}
+footer .in{max-width:1060px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--ink3);text-decoration:none;margin-right:16px}
+@media(max-width:640px){nav .links a.hideS{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a class="brand" href="/"><img src="/assets/icon-192.png" alt="My Digital Sevak logo" /><span>My Digital Sevak</span></a>
+  <div class="links">
+    <a href="/agency-management-software/" class="hideS">Agency Software</a>
+    <a href="/features/instagram-scheduler/" class="hideS">Instagram Scheduler</a>
+    <a href="#demo" class="hideS" data-book-demo="blog-kanban-board-content-team-nav">Book a demo</a>
+    <a class="btn" href="/app/#signup">Get started</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="glow"></div><div class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div>
+  <h1>Kanban Board for a Content Team: Columns That Match How Posts Actually Move</h1>
+  <p class="byline">By <b><a href="/about/" style="color:inherit;text-decoration:none">Nishant Singh</a></b>, founder of My Digital Sevak — written after running a social media agency across 63+ brands · Published <b>30 Nov 2026</b></p>
+</div></header>
+
+<main class="wrap">
+  <div class="answer"><b>Short answer:</b> give a content team's kanban board one column per handoff: Briefed, In production, In review, With client, Changes, Approved, Scheduled, Posted. Write an exit rule for each column, cap In production at two or three posts per maker, use clients as swimlanes, and make Posted, not "file sent", the last column.</div>
+
+  <p>Every content team we've seen starts with To Do, Doing, Done. It lasts about three weeks. Then "Doing" holds a reel the editor is cutting, a carousel waiting for the client's product photos and a festival post the client hasn't approved, and nobody can tell which is stuck where.</p>
+  <p>The fix isn't a better tool. It's columns that match the real handoffs in your team, plus a few rules about what moves a card. This is the setup we use for a social media team making a few hundred posts a month across brands. If you're still deciding whether a plain board tool is enough, read <a href="/blog/trello-social-media-agencies/">where Trello stops working for agencies</a> first. This post is about setting up the board itself.</p>
+
+  <h2>What columns should a content team's kanban board have?</h2>
+  <p>Asana's kanban guide puts it simply: <a href="https://asana.com/resources/what-is-Kanban" rel="noopener" target="_blank">a content team might use "Drafting" and "Editing"</a> where an engineering team uses "Development" and "Testing". Columns are your workflow, not generic buckets. Microsoft's Azure Boards guidance adds the other half: <a href="https://learn.microsoft.com/en-us/previous-versions/azure/devops/boards/boards/wip-limits" rel="noopener" target="_blank">keep the number of columns to a minimum while still showing the key handoffs</a>. For an agency, these are the handoffs:</p>
+  <div class="twrap"><table>
+    <thead><tr><th>Column</th><th>Who owns the card here</th><th>Exit rule: the card moves on when…</th></tr></thead>
+    <tbody>
+      <tr><td>Briefed</td><td>Maker (designer / editor)</td><td>The maker has the brief, the inputs and the making day, and has started</td></tr>
+      <tr><td>In production</td><td>Maker</td><td>The final file and the caption are attached to the card</td></tr>
+      <tr><td>In review</td><td>Account manager / lead</td><td>Spelling, brand colours, logo, offer details and the caption have been checked against the brief</td></tr>
+      <tr><td>With client</td><td>Client (tracked by the account manager)</td><td>The client has approved it or asked for changes in writing</td></tr>
+      <tr><td>Changes</td><td>Maker</td><td>The new version is attached and goes back to In review, not straight to the client</td></tr>
+      <tr><td>Approved</td><td>Account manager</td><td>It's scheduled for the agreed date and time</td></tr>
+      <tr><td>Scheduled</td><td>System / account manager</td><td>It has gone live</td></tr>
+      <tr><td>Posted</td><td>Nobody</td><td>Someone has seen it on the live feed with the right caption</td></tr>
+    </tbody>
+  </table></div>
+  <p>Notice the test behind each column: <b>the owner changes</b>. If two neighbouring columns have the same owner and the same next step, merge them. If one column hides two owners (a "Waiting" column holding both client approvals and missing product photos), split it, because those need different people to chase them.</p>
+
+  <h2>Why does every column need an exit rule?</h2>
+  <p>Because "done" means something different to each person. To a designer, done is "I exported the PNG". To the account manager, done is "client approved". To the client, done is "it's on my Instagram". Without written rules, cards move when people feel finished, not when the work is.</p>
+  <p>Tools reinforce this. Jira, for example, treats the rightmost column of a board as done, and users have <a href="https://jira.atlassian.com/browse/JSWSERVER-20539" rel="noopener" target="_blank">asked Atlassian to document that column as the "definition of done"</a>. Kanban practice recommends a definition of done for every column, not just the last one. Put the exit rule in the column description or pin it at the top of the column. Our rule for the last column is the strictest: a card is only Posted once someone has seen it live. A scheduled post that failed at 7 pm because a Meta token expired is the most expensive card on the board.</p>
+
+  <h2>How many cards should be allowed in each column?</h2>
+  <p>This is where kanban earns its name. A work-in-progress (WIP) limit caps how many cards can sit in a column at once. Microsoft's guidance is to <a href="https://learn.microsoft.com/en-us/previous-versions/azure/devops/boards/boards/wip-limits" rel="noopener" target="_blank">start with no more than two or three items per team member working in a stage</a>, keep limits low at first to expose bottlenecks, and revisit them after a few weeks. For a content team that becomes:</p>
+  <ul class="list">
+    <li><b>In production:</b> 2–3 cards per maker. A designer with nine posts "in production" is working on one and has eight waiting. Leave the other eight in Briefed so the board says so.</li>
+    <li><b>In review:</b> 1–2 per reviewer. If this column fills up, the bottleneck is your account manager, not the designers. That's usually the real finding.</li>
+    <li><b>With client:</b> no limit. You can't control it. Flag age instead: anything waiting more than a working day gets a nudge, two days and the posting date is at risk.</li>
+    <li><b>Approved / Scheduled / Posted:</b> no limit.</li>
+  </ul>
+  <p>Most tools treat the limit as a warning, not a lock. Adobe Workfront's docs say its WIP limit is <a href="https://experienceleague.adobe.com/en/docs/workfront/using/agile/kanban/work-in-progress-limit-on-the-kanban-board" rel="noopener" target="_blank">simply a visual warning</a> that doesn't stop the team from adding more. That's fine. The point is that someone sees the red column in the morning and asks why.</p>
+
+  <h2>Swimlanes: by client, by maker, and one for emergencies</h2>
+  <p>Columns are stages; swimlanes are horizontal rows that split the same columns into groups. Three that work for content teams:</p>
+  <ol class="list">
+    <li><b>By client</b> for the account manager's view: one row per brand shows at a glance that Brand A has four posts with the client and Brand B has nothing in production for Friday.</li>
+    <li><b>By maker</b> for the morning check: one row per designer and editor makes overload obvious.</li>
+    <li><b>An expedite lane</b> for moment marketing: a cricket win, a sudden festival announcement, a client's flash sale. Kanban teams have long kept an "Expedite" lane for exactly this. Limit it to one card at a time or every request becomes "urgent".</li>
+  </ol>
+  <p>Don't make one board per client. Fifteen boards means nobody sees the whole week, and makers juggle fifteen tabs. One board, filtered or grouped by client, does the same job.</p>
+
+  <h2>What should be on each card?</h2>
+  <p>A card should answer "what, for whom, by when, where's the file" without opening it:</p>
+  <ul class="list">
+    <li>Brand and format (reel, carousel, static, story)</li>
+    <li><b>Posting date and making day</b>. The making day is usually two working days earlier; see why in our <a href="/blog/content-production-workflow-agencies/">content production workflow</a></li>
+    <li>Maker's name</li>
+    <li>Link to the final file and the caption</li>
+    <li>Revision round (v1, v2, v3) so repeat changes are visible</li>
+  </ul>
+
+  <h2>The 10-minute daily board walk</h2>
+  <p>Walk the board from right to left, the standard kanban habit, because cards nearest to done are worth the most. Posted: did yesterday's posts actually go live? Scheduled: is everything for today and tomorrow there? With client: who needs a nudge? In review: what can be cleared before lunch? Only then look at In production and Briefed. Ten minutes, standing, every morning. If a card hasn't moved in two days, the person who owns it says why.</p>
+
+  <figure class="shot">
+  <img src="/assets/app-workload.webp" alt="Workload view next to the kanban board for a content team, showing each maker's posts by making day" loading="lazy" />
+  <figcaption>The Workload view: each maker's posts by making day. Use it with the board to spot who is over their WIP limit before you hand out the week.</figcaption>
+  </figure>
+
+  <h2>How the board works in My Digital Sevak</h2>
+  <p>We built this into our own <a href="/agency-management-software/">agency management software</a> because our team lived on the board. In the Board view:</p>
+  <ul class="list">
+    <li><b>Posts already have the right columns.</b> Every post moves through Briefed, In Production, In Review, Sent to Client, Revision, Approved, Scheduled and Posted (plus Missed). These statuses are fixed because client approvals, publishing and reports run on them. Other lists, like internal projects, can have their own custom statuses.</li>
+    <li><b>Group by what you need</b>: status, assignee, priority, due date, client, list, type or tag. Dragging a card to another column changes its status, or its assignee or priority when grouped that way.</li>
+    <li><b>WIP limits per column.</b> Set a number on any column; at the limit the count turns amber, over it the column turns red and you get a warning when you drop another card in. It warns, it doesn't block.</li>
+    <li><b>Collapse columns</b> you don't need today, like Posted.</li>
+    <li>The same tasks show as a list, a calendar and a <a href="/blog/task-management-social-media-agency/">workload view</a>, and approved posts publish to Instagram and Facebook through the <a href="/features/instagram-scheduler/">Instagram scheduler</a>.</li>
+  </ul>
+  <p>We don't put clients on the internal board. They see their own posts in the client portal and approve or ask for changes there, so your team can keep honest notes on cards without worrying who's reading.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What columns should a content team kanban board have?</h3>
+  <p>One column per handoff: Briefed, In production, In review, With client, Changes, Approved, Scheduled and Posted. Each column should mean a different person is now responsible. If two columns have the same owner and the same next step, merge them; if one column hides two owners, split it.</p>
+  <h3>What is a good WIP limit for a content team?</h3>
+  <p>Start at two or three posts per maker in the In production column and one or two per reviewer in In review. Keep it low at first so bottlenecks show up, then adjust after a few weeks. Don't limit the With client column; you can't control it, so flag cards that wait too long instead.</p>
+  <h3>Should each client have its own kanban board?</h3>
+  <p>No. Fifteen boards means nobody sees the whole week. Keep one board for all content, use the client as a swimlane or a filter, and let each maker filter to their own cards. A per-client view is useful for the account manager, but it should be a filtered view of the same board.</p>
+
+  <h2>Sources</h2>
+  <p class="note">Checked on 30 November 2026: <a href="https://asana.com/resources/what-is-Kanban" rel="noopener" target="_blank">Asana, "What is Kanban?"</a>; <a href="https://learn.microsoft.com/en-us/previous-versions/azure/devops/boards/boards/wip-limits" rel="noopener" target="_blank">Microsoft Learn, WIP limits on Azure Boards</a>; <a href="https://experienceleague.adobe.com/en/docs/workfront/using/agile/kanban/work-in-progress-limit-on-the-kanban-board" rel="noopener" target="_blank">Adobe Workfront, WIP limit on the Kanban board</a>; <a href="https://jira.atlassian.com/browse/JSWSERVER-20539" rel="noopener" target="_blank">Atlassian Jira issue on the rightmost column as definition of done</a>. Running a team in <a href="/agencies/noida/">Noida</a> or elsewhere in NCR? The same board works whether makers are in the office or remote.</p>
+
+  <div class="cta">
+    <h2>A board where every card is a real post</h2>
+    <p>Board, list, calendar and workload views, client approvals and auto-publishing in one <a href="/agency-management-software/">agency workspace</a>. From ₹999/month. Try it free for 3 days, no card needed, with a 7-day money-back guarantee.</p>
+    <div class="cta-row"><a class="btn" href="/app/#signup">Get started</a><a href="#demo" class="btn ghost" data-book-demo="blog-kanban-board-content-team-cta">Book a demo</a></div>
+  </div>
+<!-- related:start -->
+  <section class="related" style="margin-top:48px;padding-top:28px;border-top:1px solid var(--border)">
+    <h2 style="margin-top:0">Related guides</h2>
+    <ul style="padding-left:20px">
+    <li><a href="/blog/social-media-manager-burnout/">Social Media Manager Burnout: Causes and Fixes That Work</a></li>
+    <li><a href="/blog/client-not-sending-content-on-time/">Client Not Sending Content on Time? The System That Works</a></li>
+    <li><a href="/blog/work-from-home-attendance-tracking/">Work From Home Attendance Tracking Your Team Won&#x27;t Hate</a></li>
+    <li><a href="/blog/handle-client-revisions-social-media-content/">How to Handle Client Revisions on Social Media Content</a></li>
+    </ul>
+  </section>
+<!-- related:end -->
+</main>
+
+<footer><div class="in">
+  <span>© 2026 Advance Media Solution · Rudrapur, Uttarakhand</span>
+  <span>
+    <a href="/">Home</a><a href="/agency-management-software/">Agency Management Software</a>
+    <a href="/features/instagram-scheduler/">Instagram Scheduler</a>
+    <a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+  </span>
+</div></footer>
+<script src="/app/demo.js?v=1" defer></script>
+<script src="/assets/buybar.js?v=1" defer></script>
+</body>
+</html>

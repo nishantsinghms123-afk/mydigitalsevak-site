@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BSGKNS7J31"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BSGKNS7J31');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Agency Data Security: 2FA, Roles and a Staff Exit Checklist</title>
+<meta name="description" content="Protect client accounts at your agency: which 2FA to use, how to switch it on for the whole team, who should see what, and the exit-day access checklist." />
+<link rel="canonical" href="https://mydigitalsevak.in/blog/agency-data-security-two-factor-authentication/" />
+<meta name="theme-color" content="#0A0A0B" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<meta property="og:title" content="Agency Data Security: 2FA, Roles and a Staff Exit Checklist" />
+<meta property="og:description" content="Which 2FA to use, who should see what, and the access list to run on an employee's last day." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://mydigitalsevak.in/blog/agency-data-security-two-factor-authentication/" />
+<meta property="og:site_name" content="My Digital Sevak" />
+<meta property="og:image" content="https://mydigitalsevak.in/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Agency Data Security: 2FA, Roles and a Staff Exit Checklist" />
+<meta name="twitter:image" content="https://mydigitalsevak.in/assets/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Agency Data Security: 2FA, Roles and a Staff Exit Checklist",
+  "description": "Protect client accounts at your agency: which 2FA to use, how to switch it on for the whole team, who should see what, and the exit-day access checklist.",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Person",
+    "name": "Nishant Singh",
+    "url": "https://mydigitalsevak.in/about/",
+    "jobTitle": "Founder, My Digital Sevak"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "My Digital Sevak",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mydigitalsevak.in/assets/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": "https://mydigitalsevak.in/blog/agency-data-security-two-factor-authentication/",
+  "image": "https://mydigitalsevak.in/assets/og-image.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mydigitalsevak.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://mydigitalsevak.in/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Agency Data Security and 2FA",
+      "item": "https://mydigitalsevak.in/blog/agency-data-security-two-factor-authentication/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is SMS OTP enough for an agency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's far better than a password alone, so use it where nothing else is offered. For work email, Facebook and your agency tools, choose an authenticator app or a passkey. SMS codes depend on one SIM card, which can be lost, replaced or handed over when an employee leaves."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I force my team to use two-factor authentication?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in many business tools. Google Workspace lets an admin make 2-Step Verification required, and a Meta business portfolio can require two-factor authentication for admins only or for everyone. Do the setup together on a call first, so nobody is locked out in the middle of client work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should an ex-employee's access be removed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On their last working day, during the exit conversation. Reconnect anything that runs on their login first, then remove them from email, the Meta portfolio, client accounts, your workspace, design tools and WhatsApp groups. Finish by changing any shared password they could see. A written list with times makes it routine."
+      }
+    }
+  ]
+}
+</script>
+<!-- Fontshare: Clash Display + Satoshi -->
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#0A0A0B;--bg2:#0E0E11;--surface:rgba(255,255,255,.03);--border:rgba(255,255,255,.09);
+--ink:#F4F4F6;--ink2:rgba(255,255,255,.82);--ink3:rgba(255,255,255,.6);
+--brand:#ff00ee;--brand-light:#FF66F5;--brand-wash:rgba(255,0,238,.12);--cyan:#46E0FF}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Satoshi',system-ui,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:800px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+nav .in{max-width:1060px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+nav a.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+nav a.brand img{width:34px;height:34px;border-radius:9px}
+nav .links{display:flex;gap:22px;align-items:center}
+nav .links a{color:var(--ink3);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--brand-light)}
+.btn{display:inline-block;background:linear-gradient(100deg,var(--brand),var(--brand-light));color:#fff;font-weight:700;
+padding:13px 26px;border-radius:12px;text-decoration:none;box-shadow:0 6px 30px rgba(255,0,238,.35)}
+.btn.ghost{background:var(--surface);border:1px solid var(--border);box-shadow:none;color:var(--ink2)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+header.hero{padding:80px 0 40px;position:relative;overflow:hidden}
+.glow{position:absolute;width:720px;height:720px;border-radius:50%;top:-380px;right:-220px;pointer-events:none;
+background:radial-gradient(circle,rgba(255,0,238,.18) 0%,rgba(255,0,238,0) 62%)}
+.crumb{font-size:14px;color:var(--ink3);margin-bottom:18px}
+.crumb a{color:var(--ink3);text-decoration:none}
+.byline{font-size:14.5px;color:var(--ink3);margin-top:16px}
+.byline b{color:var(--ink2)}
+h1{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(30px,4.8vw,46px);line-height:1.12;letter-spacing:-.5px}
+h2{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(23px,3.2vw,30px);line-height:1.2;margin:56px 0 16px}
+h3{font-family:'Clash Display',sans-serif;font-weight:600;font-size:19px;margin:30px 0 8px}
+p{margin-bottom:16px;color:var(--ink2)}
+a{color:var(--brand-light)}
+.answer{background:var(--brand-wash);border:1px solid rgba(255,0,238,.25);border-radius:14px;padding:20px 22px;margin:20px 0;color:var(--ink)}
+ul.list,ol.list{margin:0 0 18px 22px;color:var(--ink2)}
+ul.list li,ol.list li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14.5px}
+th,td{text-align:left;padding:11px 12px;border:1px solid var(--border);vertical-align:top}
+th{background:var(--surface);font-weight:700;color:var(--ink)}
+td{color:var(--ink2)}
+.twrap{overflow-x:auto}
+code{font-size:14.5px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:1px 6px}
+.shot{margin:28px 0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--surface)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{font-size:13.5px;color:var(--ink3);padding:10px 16px;border-top:1px solid var(--border)}
+.shot.phone{max-width:380px;margin-left:auto;margin-right:auto}
+.msg{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--brand);border-radius:12px;padding:16px 20px;margin:18px 0}
+.msg b.t{display:block;font-size:13.5px;color:var(--ink3);margin-bottom:6px}
+.msg p:last-child{margin-bottom:0}
+.note{font-size:14px;color:var(--ink3)}
+.cta{margin:64px 0;background:linear-gradient(140deg,rgba(255,0,238,.16),rgba(70,224,255,.07));border:1px solid rgba(255,0,238,.3);
+border-radius:20px;padding:40px 32px;text-align:center}
+.cta h2{margin:0 0 12px}
+footer{border-top:1px solid var(--border);margin-top:80px;padding:34px 0;font-size:14px;color:var(--ink3)}
+footer .in{max-width:1060px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--ink3);text-decoration:none;margin-right:16px}
+@media(max-width:640px){nav .links a.hideS{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a class="brand" href="/"><img src="/assets/icon-192.png" alt="My Digital Sevak logo" /><span>My Digital Sevak</span></a>
+  <div class="links">
+    <a href="/agency-management-software/" class="hideS">Agency Software</a>
+    <a href="/features/instagram-scheduler/" class="hideS">Instagram Scheduler</a>
+    <a href="#demo" class="hideS" data-book-demo="blog-agency-data-security-two-factor-authentication-nav">Book a demo</a>
+    <a class="btn" href="/app/#signup">Get started</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="glow"></div><div class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div>
+  <h1>Agency Data Security: Two-Factor Authentication, Roles and Staff Exits</h1>
+  <p class="byline">By <b><a href="/about/" style="color:inherit;text-decoration:none">Nishant Singh</a></b>, founder of My Digital Sevak — written after running a social media agency across 63+ brands · Published <b>4 Dec 2026</b></p>
+</div></header>
+
+<main class="wrap">
+  <div class="answer"><b>Short answer:</b> Three habits cover most of an agency's security risk. Turn on two-factor authentication for every person, using an authenticator app or passkey instead of SMS. Give each person only the clients and tools their job needs. And remove all their access on the day they leave, from a written list.</div>
+
+  <p>In December 2025 an agency called BFJ Digital <a href="https://bfj.digital/insights/how-a-forgotten-account-cost-our-client--60k/" rel="noopener" target="_blank">wrote about a client's hacked Meta ad account</a>. The attackers came in on a Friday night, raised the daily budget from $350 to $130,000 and spent nearly $60,000 within 96 hours. They got in through "a legacy agency account that a staff member had added years ago and never removed". Getting the money back from Meta took four months.</p>
+  <p>An old login was still lying around with the keys to the ad account. Most agencies have a few of those, and you can find yours this week without buying anything.</p>
+
+  <h2>Which accounts should an agency protect first?</h2>
+  <p>Start with the accounts that can open other accounts or spend money. If you protect only the first three rows today, you've done the most useful part.</p>
+  <div class="twrap"><table>
+    <thead><tr><th>Order</th><th>Account</th><th>What someone could do with it</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Work email (Google Workspace, Zoho or Gmail)</td><td>Reset the password of almost every other tool</td><td>2FA for everyone, required by the admin</td></tr>
+      <tr><td>2</td><td>Facebook profiles of everyone in your Meta business portfolio</td><td>Run ads, post as clients, remove your own team</td><td>2FA for everyone, full control for very few</td></tr>
+      <tr><td>3</td><td>Bank, Razorpay, GST portal</td><td>Move money, change where payments go</td><td>Owner and accounts person only</td></tr>
+      <tr><td>4</td><td>Agency workspace and scheduler</td><td>See all clients, publish a post</td><td>2FA for admins and managers, then everyone</td></tr>
+      <tr><td>5</td><td>Drive, Canva, Adobe</td><td>Copy or delete client files</td><td>Share by folder, with work emails only</td></tr>
+      <tr><td>6</td><td>Domain and hosting logins</td><td>Take a client's website or email offline</td><td>Client owns them, you hold a separate user</td></tr>
+    </tbody>
+  </table></div>
+  <p>Row two surprises people. Your team usually reaches client Pages through their <b>own Facebook accounts</b>. A designer who uses the same password for Facebook and a food app is now part of your client's security.</p>
+
+  <h2>Which type of two-factor authentication should you use?</h2>
+  <p>Two-factor authentication (2FA, or two-step verification) means a password alone isn't enough to sign in. The second step is usually one of these:</p>
+  <div class="twrap"><table>
+    <thead><tr><th>Second step</th><th>How good is it?</th><th>The problem in an agency</th></tr></thead>
+    <tbody>
+      <tr><td>SMS OTP</td><td>Much better than nothing</td><td>Tied to one SIM. Google's admin guide says <a href="https://knowledge.workspace.google.com/admin/security/protect-your-business-with-2-step-verification" rel="noopener" target="_blank">"Text messages are discouraged"</a></td></tr>
+      <tr><td>Authenticator app (6-digit code)</td><td>Good, free, works without network</td><td>A person can still be tricked into typing the code on a fake page</td></tr>
+      <tr><td>Passkey (fingerprint, face or PIN on your own device)</td><td>Best of the three, because it works only on the real website</td><td>Not offered by every tool yet</td></tr>
+    </tbody>
+  </table></div>
+  <p>My rule for a small team: passkeys on Google and Facebook where they're offered, an authenticator app everywhere else, and SMS only when there's no other choice.</p>
+  <p>2FA has a limit worth telling your team about. In July 2026 the security firm Huntress described <a href="https://www.huntress.com/blog/meta-business-manager-phishing" rel="noopener" target="_blank">fake "Meta partner" invitations</a> that were sent through Meta's own system, so they came from a genuine Meta address. The page behind the link asked for the password and then for the 2FA code. So teach one sentence: <b>never sign in from a link in an email. Open Business Suite yourself and look for the request there.</b></p>
+
+  <h2>How do you turn on 2FA for the whole team?</h2>
+  <p>Do it in one sitting, with everybody in the room or on a call. If you only send a message that says "please enable 2FA", some people will do it and the rest will mean to.</p>
+  <ol class="list">
+    <li><b>Pick a 30-minute slot.</b> Monday morning, phones charged, an authenticator app installed beforehand.</li>
+    <li><b>Work email first.</b> In Google Workspace an admin can make 2-Step Verification required, not just available. Google says it can cut account takeover "by as much as 50%".</li>
+    <li><b>Then Facebook.</b> Each person turns on 2FA in their own account. After that, someone with full control of your portfolio opens Settings, Business portfolio info, Business options, and sets two-factor authentication to <a href="https://support.chatarchitect.com/books/meta-business-portfolio-setup/page/turn-on-the-two-factor-authentication-requirement-in-your-business-portfolio" rel="noopener" target="_blank">"Everyone"</a>.</li>
+    <li><b>Then the tools that hold client work:</b> your scheduler, task software, Canva and Drive.</li>
+    <li><b>Save the recovery codes.</b> Each person keeps their own, somewhere other than the phone that makes the codes. A printed page at home is fine.</li>
+    <li><b>Have two admins for everything.</b> If the only admin drops their phone in the Ganga at Rishikesh, the agency is locked out too. Meta also recommends two active people with full control.</li>
+  </ol>
+  <p>Don't set up client accounts so the code comes to one employee's phone. We've explained why, and what to do about the client's OTP, in <a href="/blog/collect-client-social-media-passwords-safely/">how to collect client passwords safely</a>.</p>
+
+  <h2>Who should be able to see what?</h2>
+  <p>Give access by job, not by how much you trust someone. A good designer doesn't need your invoices, and having no access also protects them when something goes wrong. This is the split I'd use for a team of up to 15:</p>
+  <div class="twrap"><table>
+    <thead><tr><th>Role</th><th>Needs</th><th>Doesn't need</th></tr></thead>
+    <tbody>
+      <tr><td>Owner</td><td>Everything, with the strongest 2FA</td><td>To be the only admin</td></tr>
+      <tr><td>Account manager</td><td>Their clients, approvals, publishing</td><td>Bank, salaries, full control of the Meta portfolio</td></tr>
+      <tr><td>Designer or editor</td><td>Their tasks, the brand folder, references</td><td>Client logins, ad accounts, finance</td></tr>
+      <tr><td>Ads person</td><td>Ad accounts of the clients they run</td><td>Other clients' ad accounts</td></tr>
+      <tr><td>Accounts</td><td>Invoices, GST and TDS records</td><td>Client social accounts</td></tr>
+      <tr><td>Freelancer</td><td>One folder and one task list, with an end date</td><td>A permanent login</td></tr>
+    </tbody>
+  </table></div>
+  <p>Give everyone their own login. When five people share "designer@", you can't remove one of them and you can't tell who did what.</p>
+
+  <h2>What should you do on the day an employee leaves?</h2>
+  <p>Do all of this on the last working day, during the exit conversation. Tell people about the list when they join, so nobody takes it personally later.</p>
+  <ol class="list">
+    <li><b>Check what runs on their login.</b> If they connected a client's Instagram to your scheduler, the connection can stop when their access goes. Reconnect it with another admin first.</li>
+    <li><b>Move their work.</b> Reassign open tasks, approvals and files they own in Drive.</li>
+    <li><b>Work email.</b> Remove their recovery phone and email, change the password, remove connected apps and sign out all sessions, as in <a href="https://knowledge.workspace.google.com/admin/users/maintain-data-security-after-an-employee-leaves" rel="noopener" target="_blank">Google's own list</a>. You can <a href="https://knowledge.workspace.google.com/admin/users/suspend-a-user-temporarily" rel="noopener" target="_blank">suspend the account</a> instead of deleting it: the data stays, though you keep paying for the seat.</li>
+    <li><b>Meta business portfolio.</b> Remove them under People. Then check the clients' portfolios, where someone may have added them directly.</li>
+    <li><b>Other direct access.</b> LinkedIn Pages, YouTube channels, Google Business Profiles, Analytics, WordPress users.</li>
+    <li><b>Workspace, scheduler, Canva, Adobe.</b> Remove the user. Don't just change their role.</li>
+    <li><b>WhatsApp groups.</b> Every client group and every internal one. It's the easiest step to forget.</li>
+    <li><b>Shared passwords.</b> Change each one they could see, starting with those they used.</li>
+    <li><b>Devices.</b> Take back the laptop and office SIM, and ask them to delete client files from their own phone.</li>
+  </ol>
+  <p>Keep the list as a template and copy it for each exit, with a name and time against every line. For a client leaving, use the <a href="/blog/client-offboarding-checklist-marketing-agency/">client offboarding checklist</a> instead.</p>
+
+  <h3>The 20-minute check, every three months</h3>
+  <p>Open the People list in your Meta portfolio, your email admin, your workspace and your Drive sharing. For each name ask: do they still work here, and do they still work on this client? Meta's security advice is to <a href="https://support.chatarchitect.com/books/meta-business-portfolio-setup/page/best-practices-for-making-a-business-portfolio-more-secure" rel="noopener" target="_blank">remove people who haven't logged in for 90 days</a>, especially anyone with full control. Look at the Partners list too, because old agencies stay there until someone removes them.</p>
+
+  <h2>What if an account is already hacked?</h2>
+  <ol class="list">
+    <li><b>Stop the spending.</b> Pause campaigns if you can still get in, and ask the bank to block the card on the ad account.</li>
+    <li><b>Take screenshots</b> of what you see: names, times, ads, emails. Be quick, and don't let it delay the next step.</li>
+    <li><b>Cut access.</b> Remove unknown people and partners, change passwords, sign out all sessions.</li>
+    <li><b>Call the client.</b> Within the hour, from the owner, with what you know and what you're doing.</li>
+    <li><b>Report it.</b> To the platform, and to the cybercrime helpline 1930 or cybercrime.gov.in if money was lost.</li>
+  </ol>
+  <p>There's a legal side as well. <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" rel="noopener" target="_blank">CERT-In's 2022 directions</a> tell companies to report listed cyber incidents within 6 hours of noticing them, and the list includes "Unauthorised access to social media accounts". Ask your lawyer now how that applies to you, so you aren't reading it for the first time at midnight. If customer data was exposed, the <a href="/blog/dpdp-act-marketing-agencies-india/">DPDP Act</a> adds its own duties from May 2027. For what to say in public, see our <a href="/blog/social-media-crisis-management-plan-brands-india/">crisis plan</a>.</p>
+
+  <h2>How this works in our own software</h2>
+  <p>In <a href="/agency-management-software/">My Digital Sevak</a>, each person can turn on two-step verification with an authenticator app and gets recovery codes. An admin can require it for chosen roles, see who has it on, and reset it when someone loses a phone. You can also sign people out after a set time without activity.</p>
+  <figure class="shot">
+  <img src="/assets/dark-settings.png" alt="Agency software settings with Team members and Activity log, used to control staff access" loading="lazy" />
+  <figcaption>Team members and the Activity log sit in Settings. Removing a person there ends their session straight away.</figcaption>
+  </figure>
+  <p>Designers and editors see only the tasks they're part of. Saved client logins can be opened only by admins and managers, and each opening is recorded with a name. Instagram connects to the <a href="/features/instagram-scheduler/">scheduler</a> through Meta's own login, so no password is stored for it.</p>
+  <p>The limits: there are no passkeys or hardware keys yet, the two-step rule covers staff and not client logins, and removing someone from our workspace doesn't remove them from Meta, Google or WhatsApp. You still need the exit list above, whether you're five people in <a href="/agencies/pune/">Pune</a> or fifty in <a href="/agencies/gurugram/">Gurugram</a>.</p>
+
+  <h2>Start with the names</h2>
+  <p>Before you change any setting, open the People list in your Meta business portfolio and read it aloud. If you reach a name and have to think about who that is, you've found your first job for today.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>Is SMS OTP enough for an agency?</h3>
+  <p>It's far better than a password alone, so use it where nothing else is offered. For work email, Facebook and your agency tools, choose an authenticator app or a passkey. SMS codes depend on one SIM card, which can be lost, replaced or handed over when an employee leaves.</p>
+  <h3>Can I force my team to use two-factor authentication?</h3>
+  <p>Yes, in many business tools. Google Workspace lets an admin make 2-Step Verification required, and a Meta business portfolio can require two-factor authentication for admins only or for everyone. Do the setup together on a call first, so nobody is locked out in the middle of client work.</p>
+  <h3>When should an ex-employee's access be removed?</h3>
+  <p>On their last working day, during the exit conversation. Reconnect anything that runs on their login first, then remove them from email, the Meta portfolio, client accounts, your workspace, design tools and WhatsApp groups. Finish by changing any shared password they could see. A written list with times makes it routine.</p>
+
+  <p class="note">Sources, read on 4 December 2026: <a href="https://bfj.digital/insights/how-a-forgotten-account-cost-our-client--60k/" rel="noopener" target="_blank">BFJ Digital</a>, <a href="https://www.huntress.com/blog/meta-business-manager-phishing" rel="noopener" target="_blank">Huntress</a>, Google Workspace admin help and <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" rel="noopener" target="_blank">CERT-In's directions of 28 April 2022</a>. The Meta portfolio steps come from a copy of Meta's help pages published by ChatArchitect, and menu names can change. The role split and the exit list are our own working advice. This isn't legal advice.</p>
+
+  <div class="cta">
+    <h2>Give each person only what they need</h2>
+    <p>Roles, two-step sign-in, client approvals and Instagram scheduling in one <a href="/agency-management-software/">agency workspace</a>. From ₹999/month. Try it free for 3 days, no card needed, with a 7-day money-back guarantee.</p>
+    <div class="cta-row"><a class="btn" href="/app/#signup">Get started</a><a href="#demo" class="btn ghost" data-book-demo="blog-agency-data-security-two-factor-authentication-cta">Book a demo</a></div>
+  </div>
+<!-- related:start -->
+  <section class="related" style="margin-top:48px;padding-top:28px;border-top:1px solid var(--border)">
+    <h2 style="margin-top:0">Related guides</h2>
+    <ul style="padding-left:20px">
+    <li><a href="/blog/data-localisation-client-social-media-accounts/">Data Localisation for Client Social Media Accounts</a></li>
+    <li><a href="/blog/handle-abusive-client-agency-staff/">How to Handle an Abusive Client and Protect Agency Staff</a></li>
+    <li><a href="/blog/reel-production-checklist/">Reel Production Checklist for Brands: Script to Publish</a></li>
+    <li><a href="/blog/automated-social-media-reports-clients/">Automated Social Media Reports for Clients: What to Automate</a></li>
+    </ul>
+  </section>
+<!-- related:end -->
+</main>
+
+<footer><div class="in">
+  <span>© 2026 Advance Media Solution · Rudrapur, Uttarakhand</span>
+  <span>
+    <a href="/">Home</a><a href="/agency-management-software/">Agency Management Software</a>
+    <a href="/features/instagram-scheduler/">Instagram Scheduler</a>
+    <a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+  </span>
+</div></footer>
+<script src="/app/demo.js?v=1" defer></script>
+<script src="/assets/buybar.js?v=1" defer></script>
+</body>
+</html>
