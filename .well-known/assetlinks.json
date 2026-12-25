@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.mydigitalsevak.app",
+      "sha256_cert_fingerprints": [
+        "E3:FD:31:F4:60:2F:61:04:21:59:70:78:7C:08:DA:91:63:B0:E8:73:63:7F:B6:07:F1:FF:EB:3E:89:91:BA:29"
+      ]
+    }
+  }
+]
